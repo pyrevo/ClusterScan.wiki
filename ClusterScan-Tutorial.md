@@ -16,7 +16,7 @@ python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.
 ```
 
 ## Output files
-There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
+If everything goes well, you should have the following files in the tutorial folder: 
 
 |File|Description|
 |---|---|
@@ -26,3 +26,5 @@ There is also a folder named “results” in which output files for exactly the
 |		human_01_features.csv | a list of features found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the score; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (and the feature) belongs. |
 |		human_01_bystanders.csv | a list of bystanders found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the score; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (but no the feature) belongs. |
 |		human_01_distribution.pdf | an histogram which shows the distribution of features in the top-10 categories by number of features. |
+
+There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
