@@ -10,8 +10,8 @@ The ClusterScan archive contains a folder named "tutorial". In this folder you c
 You can also take a look at these files in order to see how to format your own input files.
 
 ## Testing ClusterScan
-You can run your first ClusterScan analysis and check that the program is working properly by typing:
+You can run your first ClusterScan analysis and check that the program is working properly by typing in your terminal, from the tutorial folder, the code below:
 ```
 python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --desc Pfam-descriptors.txt -a human_01
 ```
-in your terminal, from the tutorial folder. There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
+There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
