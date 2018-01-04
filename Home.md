@@ -2,4 +2,4 @@
 
 ClusterScan is a tool which search for genomic clusters starting from a feature annotation. It allow the user to scan an annotation file ([BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1)) and get clusters coordinates in output. ClusterScan also need an additional two-columns file storing the feature names and the corresponding categorical information (including Gene Ontology, KEGG, Pfam accessions, etc). The user can also define a custom set of categories, making ClusterScan very flexible.
 
-- you can check your ClusterScan installation following the instructions in the [ClusterScan Tutorial](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Tutorial) page.
+- you can check your ClusterScan installation following the instructions reported in the [ClusterScan Tutorial](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Tutorial) page.
