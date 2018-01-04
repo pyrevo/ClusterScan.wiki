@@ -4,10 +4,8 @@ The ClusterScan archive contains a folder named "tutorial". In this folder you c
 |File|Description|
 |---|---|
 |	Tetraodon_nigroviridis_8.88_genes.bed | all genes from Tetraodon are annotated and stored in this bed formatted file. |
-|		Tetraodon_nigroviridis_8.88_Pfam.txt | Pfam domain annotations are stored for each protein coding gene in a two-
-column tab-delimited table. |
-|		Pfam-descriptors.txt | all Pfam accession descriptions are stored in this two-column tab-delimited table. It can be used
-with the --info parameter in order to add a brief description of the cluster ACC in the *summary.csv output. |
+|		Tetraodon_nigroviridis_8.88_Pfam.txt | Pfam domain annotations are stored for each protein coding gene in a two-column tab-delimited table. |
+|		Pfam-descriptors.txt | all Pfam accession descriptions are stored in this two-column tab-delimited table. It can be used with the --info parameter in order to add a brief description of the cluster ACC in the *summary.csv output. |
 
 
 The bed file was obtaining parsing the gff3 annotation file (assembly version: 8.0; ensembl version 88) looking for
