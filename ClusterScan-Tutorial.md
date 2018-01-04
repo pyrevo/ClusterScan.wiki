@@ -1,7 +1,7 @@
 ## Input files
-The ClusterScan archive contains a folder named "tutorial". In this folder you can find a dataset useful to run a cluster search with ClusterScan. There are three files in that folder:
+The ClusterScan archive contains a folder named "tutorial". In this folder you can find a dataset useful to run a cluster search with ClusterScan. There are three files in this folder:
 
-|File|Description|
+|File|Description|Obt|
 |---|---|
 |	Tetraodon_nigroviridis_8.88_genes.bed | all genes from Tetraodon are annotated and stored in this bed formatted file. |
 |		Tetraodon_nigroviridis_8.88_Pfam.txt | Pfam domain annotations are stored for each protein coding gene in a two-column tab-delimited table. |
