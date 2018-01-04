@@ -12,7 +12,7 @@ You can also take a look at these files in order to see how to format your own i
 ## Testing ClusterScan
 You can run your first ClusterScan analysis and check that the program is working properly by typing in your terminal, from the tutorial folder, the code below:
 ```
-python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --desc Pfam-descriptors.txt -a human_01
+python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --info Pfam-descriptors.txt -a human_01
 ```
 
 ## Output files
