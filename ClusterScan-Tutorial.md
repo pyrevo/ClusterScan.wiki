@@ -14,4 +14,6 @@ You can run your first ClusterScan analysis and check that the program is workin
 ```
 python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --desc Pfam-descriptors.txt -a human_01
 ```
+
+## Output files
 There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
