@@ -4,4 +4,4 @@ ClusterScan is a tool which search for genomic clusters starting from a feature 
 
 - you can perform your first analysis and check your ClusterScan installation following the instructions reported in the [ClusterScan Tutorial](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Tutorial) page.
 
-- if you need help or you if have any question about ClusterScan, you can open a new discussion on our [ClusterScan support](https://groups.google.com/forum/#!forum/clusterscan-support) group.
+- if you need help or if you have any question about ClusterScan, you can open a new discussion on our [ClusterScan support](https://groups.google.com/forum/#!forum/clusterscan-support) group.
