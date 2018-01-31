@@ -21,21 +21,22 @@ if you have not, you must call python before the ClusterScan script pointing to 
 python <path-to-clusterscan>/ClusterScan-master/clusterscan.py -h
 ```
 
-You can run your first ClusterScan analysis and check that the program is working properly by typing in your terminal, from the tutorial folder, the code below:
+You can run your first ClusterScan analysis, and check that the program is working properly, by entering your work directory and typing the code below in your terminal:
 ```
-python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --info Pfam-descriptors.txt -a human_01
+clusterscan.py clusterdist <path-to-clusterscan>/ClusterScan-master/tutorial/Homo_sapiens.GRCh38.85_genes.bed <path-to-clusterscan>/ClusterScan-master/tutorial/Homo_sapiens.GRCh38.85_Pfam.txt --info <path-to-clusterscan>/ClusterScan-master/tutorial/Pfam-descriptors.txt -o human_test -a human_01
 ```
+This will starts a new ClusterScan analysis and create the *human_test* folder into your work directory.
 
 ## Output files
-If everything goes well, you should have the following files in the tutorial folder: 
+If everything goes well, you should have the following files in the human_test folder: 
 
 |File|Description|
 |---|---|
-|	human_01_clusters.tsv | stores the coordinates of all the clusters found. It contains an unique ID for each cluster; the category to which the cluster belongs; the chromosome/scaffold (chr) on which it resides; its start and end coordinates; the number of features within the cluster (n_features) and the number of features which overlap the cluster but belong to a different kind of category (n_bystanders). |
-|		human_01_clusters.bed | a bed version of the previous file for bedtools/bedops compatibility. Fields respect the format and  are (from first to last column): chromosome/scaffold on which the cluster resides; its start/end coordinates using a 0-based start and 1-based end system of coordinates; the cluster ID; the number of features within the cluster; the strand; the category describing the cluster. |
+|	human_01_clusters.tsv | stores the coordinates of all the clusters found. It contains an unique ID for each cluster; the category to which the cluster belongs; the chromosome/scaffold (chr) on which it resides; its start and end coordinates; the number of features within the cluster (n_features) and the number of features which overlap the cluster but belong to a different category (n_bystanders). |
+|		human_01_clusters.bed | a bed version of the previous file for compatibility with other tools for downstream analysis. Fields respect the bed format and are (from first to last column): chromosome/scaffold on which the cluster resides; its start/end coordinates using a 0-based start and 1-based end system of coordinates; the cluster ID; the number of features within the cluster; the strand; the category describing the cluster. |
 |		human_01_summary.tsv | contains a category based summary of the cluster analysis with the category; the number of clusters found for each category (n_clusters); the total number of features found for clusters belonging to each category (n_ft); the number of bystanders (n_bs); the number of features and bystanders found in the clusters which contains the minimal and the maximal number of these features (max_ft and min_ft / max_bs and min_bs) for each category. |
-|		human_01_features.tsv | a list of features found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the score; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (and the feature) belongs. |
-|		human_01_bystanders.tsv | a list of bystanders found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the score; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (but no the feature) belongs. |
+|		human_01_features.tsv | a list of features found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (and the feature) belongs. |
+|		human_01_bystanders.tsv | a list of bystanders found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (but no the feature) belongs. |
 |		human_01_distribution.pdf | an histogram which shows the distribution of features in the top-10 categories by number of features. |
 
 There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
