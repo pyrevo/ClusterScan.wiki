@@ -7,7 +7,7 @@ ClusterScan comes with an example dataset useful for this tutorial and to learn 
 |---|---|---|
 |Homo_sapiens.GRCh38.85_genes.bed|[BED](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) formatted file storing all human protein coding genes.|obtained from the Ensembl [GFF3](ftp://ftp.ensembl.org/pub/release-85/gff3/homo_sapiens/Homo_sapiens.GRCh38.85.gff3.gz) annotation (assembly version: GRCh38; Ensembl version: 85) filtering for protein coding genes (type: “gene”; biotype: “protein_coding”).|
 |Homo_sapiens.GRCh38.85_Pfam.txt|two-column tab-delimited file storing the Pfam domain annotations for each protein coding gene.|obtained through the [BioMart](www.ensembl.org/biomart) web server, with filters on "Gene type" ("protein_coding") and "Attributes" ("Gene stable ID" and "Pfam domain ID").|
-|Pfam-descriptors.txt|optional two-column tab-delimited file storing all Pfam accession descriptions.|based on the [Pfam](http://pfam.xfam.org/) domain database.
+|Pfam-descriptors.txt|optional two-columns, tab-delimited file storing all Pfam accession descriptions.|based on the [Pfam](http://pfam.xfam.org/) domain database.
 
 You can also take a look at these files in order to see how to format your own input files.
 
