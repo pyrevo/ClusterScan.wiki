@@ -9,7 +9,7 @@ ClusterScan comes with an example dataset useful for this tutorial and to learn 
 |Homo_sapiens.GRCh38.85_Pfam.txt|two-column tab-delimited file storing the Pfam domain annotations for each protein coding gene.|obtained through the [BioMart](www.ensembl.org/biomart) web server, with filters on "Gene type" ("protein_coding") and "Attributes" ("Gene stable ID" and "Pfam domain ID").|
 |Pfam-descriptors.txt|optional two-columns, tab-delimited file storing all Pfam accession descriptions.|based on the [Pfam](http://pfam.xfam.org/) domain database.
 
-You can also take a look at these files in order to see how to format your own input files.
+You can take a look at these files in order to learn how to format your own input files.
 
 ## Testing ClusterScan
 You can run your first ClusterScan analysis and check that the program is working properly by typing in your terminal, from the tutorial folder, the code below:
