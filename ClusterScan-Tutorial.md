@@ -1,7 +1,7 @@
 If you have not already done yet, please follow our [ClusterScan Installation](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Installation) guide and then come back here.
 
 ## Input files
-The ClusterScan archive contains a folder named **tutorial**. If you have followed the installation tutorial you can find the tutorial folder in the **ClusterScan-master** folder. In the tutorial folder there is a dataset useful to run a cluster search with ClusterScan composed by three files:
+ClusterScan comes with an example dataset useful for this tutorial. If you have followed the installation guide, you can find a folder named **tutorial** in the _ClusterScan-master_ folder. Here there is a dataset useful to run a cluster search with ClusterScan. This dataset is composed by three files:
 
 |File|Description|Source|
 |---|---|---|
