@@ -12,6 +12,15 @@ ClusterScan comes with an example dataset useful for this tutorial and to learn 
 You can take a look at these files in order to learn how to format your own input files.
 
 ## Testing ClusterScan
+If you have added ClusterScan in your path by modifying the _bashrc_ file as described in the installation guide, you can run ClusterScan from any folder by typyng:
+```
+clusterscan.py -h
+```
+if you have not, you must call python before the ClusterScan script pointing to the directory in which the principal script resides:
+```
+python <path-to-clusterscan>/ClusterScan-master/clusterscan.py -h
+```
+
 You can run your first ClusterScan analysis and check that the program is working properly by typing in your terminal, from the tutorial folder, the code below:
 ```
 python clusterscan.py clusterdist Homo_sapiens.GRCh38.85_genes.bed Homo_sapiens.GRCh38.85_Pfam.txt --info Pfam-descriptors.txt -a human_01
