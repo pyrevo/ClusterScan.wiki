@@ -1,7 +1,7 @@
 If you have not already done yet, please follow our [ClusterScan Installation](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Installation) guide and then come back here.
 
 ## Input files
-ClusterScan comes with an example dataset useful for this tutorial and to learn how to format your own data. If you have followed the installation guide, you can find a folder named **tutorial** in the _ClusterScan-master_ folder. The dataset is composed by three files:
+ClusterScan comes with an example dataset useful for this tutorial and to learn how to format your own data. If you have followed the installation guide, you can find a folder named **tutorial** in the _ClusterScan-master_ folder. This folder contains the dataset which is composed by three files:
 
 |File|Description|Source|
 |---|---|---|
