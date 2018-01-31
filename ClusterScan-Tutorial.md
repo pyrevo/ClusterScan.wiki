@@ -47,4 +47,4 @@ If everything goes well, you should have the following files in the human_test f
 |		human_01_bystanders.tsv | a list of bystanders found to be in overlap with clusters. It contains the chromosome/scaffold (chr) on which the feature resides; its start and end coordinates; the feature name; the strand; the ID of the cluster to which it overlaps; the category to which the cluster (but no the feature) belongs. |
 |		human_01_distribution.pdf | an histogram which shows the distribution of features in the top-10 categories by number of features. |
 
-There is also a folder named “results” in which output files for exactly the same analysis are stored. You can check your output comparing them with these files.
+There is also a folder named **results** provided with ClusterScan in the _tutorial_ folder. Here you can find pre-calculated output files for exactly the same analysis in order to check your output by comparing the six files obtained.
