@@ -1,5 +1,14 @@
 ClusterScan requires [Python](https://www.python.org/downloads/release/python-2714/) (v2.7.x). [Bedtools](https://github.com/arq5x/bedtools2) (v2.25.0+) and [R](https://www.r-project.org/) (v3.0.0+) are needed to be in the user path. In order to draw high quality clusters distributions for features in the top 10 clusters (by number of features) found, it is also required to install the R library [ggplot2](http://ggplot2.org/) (v2.0.0+).
 
+***********************
+
+- [Installing Bedtools](#installing-bedtools)
+- [Installing R and the ggplot2 library](#installing-r-and-the-ggplot2-library)
+- [Installing the required Python libraries](#installing-the-required-python-libraries)
+- [Installing ClusterScan](#installing-clusterscan)
+
+***********************
+
 ### Installing Bedtools
 To install bedtools you need to download the package via GitHub and compile from source:
 ```
