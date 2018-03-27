@@ -1,5 +1,12 @@
-## Docker installation:
-ClusterScan can also be used in a docker container. Docker is an open source project intended to provide tools to performs operating-system-level virtualization also known as containerization. More information can be found [here](https://www.docker.com/what-docker). In order to use ClusterScan in a docker container, you must install the docker engine and the docker ClusterScan image.
+ClusterScan can be also ran through the docker engine. Docker is an open source project intended to provide tools to performs operating-system-level virtualization also known as containerization. More information can be found [here](https://www.docker.com/what-docker). In order to use ClusterScan in a docker container, you must install the docker engine and the docker ClusterScan image.
+
+***********************
+
+- [Installing docker engine](#installing-docker-engine)
+- [Installing ClusterScan image](#installing-clusterscan-image)
+- [Run ClusterScan through docker](#run-clusterscan-through-docker)
+
+***********************
 
 ### Installing docker engine
 If you already have the docker engine installed on your machine, you can skip this step. To install the docker engine you simply have to type:
