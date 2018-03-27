@@ -4,7 +4,7 @@ ClusterScan is a tool which search for genomic clusters starting from a feature 
 
 - you can install ClusterScan by following our [ClusterScan Installation](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Installation) guide.
 
-- you can also use ClusterScan as a docker container following the [Docker Installation](https://github.com/pyrevo/ClusterScan/wiki/Docker-Installation) guide.
+- you can also use ClusterScan as docker container following the [Docker Installation](https://github.com/pyrevo/ClusterScan/wiki/Docker-Installation) guide.
 
 - you can perform your first analysis and check your ClusterScan installation following the instructions reported in the [ClusterScan Tutorial](https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Tutorial) page.
 
