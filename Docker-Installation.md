@@ -1,10 +1,10 @@
-ClusterScan can be also ran through the docker engine. Docker is an open source project intended to provide tools to performs operating-system-level virtualization also known as containerization. More information can be found [here](https://www.docker.com/what-docker). In order to use ClusterScan in a docker container, you must install the docker engine and the docker ClusterScan image.
+ClusterScan can be also ran through the docker engine. Docker is an open source project intended to provide tools to performs operating-system-level virtualization also known as containerization. More information can be found [here](https://www.docker.com/what-docker). In order to use ClusterScan in a docker container, you must install the docker engine and the docker ClusterScan image. You can find a complete Linux installation guide of the docker engine following this [link](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 
 ***********************
 
 - [Installing docker engine](#installing-docker-engine)
 - [Installing ClusterScan image](#installing-clusterscan-image)
-- [Run ClusterScan through docker](#run-clusterscan-through-docker)
+- [Running ClusterScan through docker](#running-clusterscan-through-docker)
 
 ***********************
 
@@ -53,7 +53,7 @@ docker ps -a
 docker rm <your container ID>
 ```
 
-### Run ClusterScan through docker
+### Running ClusterScan through docker
 To run ClusterScan type:
 ```
 docker run -it -v /full/path/to/data/folder:/data sangeslab/clusterscan bash
