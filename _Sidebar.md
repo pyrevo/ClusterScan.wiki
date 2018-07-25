@@ -1,4 +1,4 @@
-# My menu
+# ClusterScan wiki
 * [Home][home]
 * [ClusterScan Installation][inst]
 * [Docker Installation][docker]
