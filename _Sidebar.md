@@ -1,8 +1,12 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [ClusterScan Installation][inst]
+* [Docker Installation][docker]
+* [Tutorial][tut]
+* [How to cite][cite]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manua
+[home]: https://github.com/pyrevo/ClusterScan/wiki/Welcome-to-the-ClusterScan-wiki!
+[inst]: https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Installation
+[docker]: https://github.com/pyrevo/ClusterScan/wiki/Docker-Installation
+[tut]: https://github.com/pyrevo/ClusterScan/wiki/ClusterScan-Tutorial
+[cite]: https://github.com/pyrevo/ClusterScan/wiki/How-to-cite-ClusterScan
