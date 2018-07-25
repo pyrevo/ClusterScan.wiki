@@ -1,4 +1,4 @@
-# ClusterScan wiki
+# ClusterScan Wiki
 * [Home][home]
 * [ClusterScan Installation][inst]
 * [Docker Installation][docker]
